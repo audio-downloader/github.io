@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Audio Downloader — How to Use</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            min-height: 100vh;
+            background: linear-gradient(135deg, #0f0c29 0%, #302b63 50%, #24243e 100%);
+            color: #e8eaed;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 48px 16px;
+        }
+        header {
+            text-align: center;
+            max-width: 680px;
+            margin-bottom: 40px;
+        }
+        header h1 {
+            font-size: 2rem;
+            font-weight: 600;
+            margin-bottom: 10px;
+            letter-spacing: -0.5px;
+        }
+        header p {
+            font-size: 1rem;
+            color: #b0b3c0;
+            line-height: 1.6;
+        }
+        .slides {
+            width: 100%;
+            max-width: 760px;
+            display: flex;
+            flex-direction: column;
+            gap: 32px;
+        }
+        .slide {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 16px;
+            padding: 16px;
+            backdrop-filter: blur(8px);
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+        }
+        .slide img {
+            width: 100%;
+            height: auto;
+            display: block;
+            border-radius: 10px;
+        }
+        .slide-caption {
+            text-align: center;
+            font-size: 0.9rem;
+            color: #b0b3c0;
+            margin-top: 12px;
+        }
+        footer {
+            margin-top: 48px;
+            font-size: 0.8rem;
+            color: #6b6f80;
+            text-align: center;
+            max-width: 560px;
+            line-height: 1.6;
+        }
+        @media (max-width: 480px) {
+            header h1 { font-size: 1.5rem; }
+            body { padding: 32px 12px; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Audio Downloader</h1>
+    <p>Two simple steps to start saving audio from web pages.</p>
+</header>
+
+<div class="slides">
+    <div class="slide">
+        <img src="slides/slide1.png" alt="Step 1: Install the extension and open a page with audio">
+        <div class="slide-caption">Step 1 — Install the extension and open a page with audio</div>
+    </div>
+    <div class="slide">
+        <img src="slides/slide2.png" alt="Step 2: Click the icon and select a track to save">
+        <div class="slide-caption">Step 2 — Click the icon and select a track to save</div>
+    </div>
+</div>
+
+<footer>After installing the extension, open any page with audio and click the icon in the Chrome toolbar.</footer>
+
+</body>
+</html>
